@@ -12,10 +12,10 @@ Repositório criado para simular o fluxo completo de colaboração em um projeto
 
 ## 👥 Equipe e Papéis
 
-* **Scrum Master:** *(inserir quem assumiu o papel)*
+* **Scrum Master:** *Cristina*
 * **Integrantes do Time de Dados:**
   * Alexandre
-  * Bruna
+  * Bruno
   * Cristina
   * Everson
   * Raisa
