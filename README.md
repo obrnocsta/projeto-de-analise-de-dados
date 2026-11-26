@@ -41,9 +41,9 @@ A integração entre as ferramentas de análise e o repositório foi realizada *
 Cada dia simulado teve duração de **4 minutos**, seguido por uma **Reunião Diária de Scrum (5 min)** convocada pelo Scrum Master para alinhamento da equipe.
 
 ### 🔹 Dia 1
-* **O que foi realizado:** *(ex.: configuração inicial do repositório, divisão das frentes e inspeção inicial das bases)*
-* **O que será feito a seguir:** *(ex.: início da limpeza de dados e verificação de acessos ao quadro Kanban)*
-* **Bloqueios / Desafios:** Visibilidade do quadro Kanban restrita apenas ao criador do repositório.
+* **O que foi realizado:** *Raisa realizou a limpeza inicial dos dados, tarefa impeditiva para a progressão das restantes do time*
+* **O que será feito a seguir:** *Análise exploratória*
+* **Bloqueios / Desafios:** Raisa enquanto estagiária teve algumas dúvida e por isso alocou algum tempo com os analistas plenas tirando dúvidas.
 
 ### 🔹 Dia 2
 * **O que foi realizado:** *(ex.: ajuste de permissões/colaboradores e início do tratamento de valores nulos e padronização)*
