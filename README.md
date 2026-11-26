@@ -36,18 +36,34 @@ A integração entre as ferramentas de análise e o repositório foi realizada *
 
 ---
 
-## 📋 Registro de Produto (Product Backlog) & Planejamento de Sprint
+## 📅 Acompanhamento da Sprint — Daily Scrums (5 Dias Simulados)
 
-O backlog foi estruturado no **GitHub Projects** contemplando as etapas centrais de um pipeline de dados. Para a **Sprint 1** (simulada em 5 ciclos de 4 minutos), o time priorizou as entregas técnicas essenciais:
+Cada dia simulado teve duração de **4 minutos**, seguido por uma **Reunião Diária de Scrum (5 min)** convocada pelo Scrum Master para alinhamento da equipe.
 
-| Tarefa | Responsáveis | Status Final |
-| :--- | :--- | :--- |
-| **Limpeza de Dados** *(tratamento de nulos, padronização e consistência)* | Equipe | ✅ Pronto |
-| **Análise Exploratória (EDA)** *(estatísticas descritivas e identificação de padrões)* | Equipe | ✅ Pronto |
-| **Visualização de Dados** *(construção de gráficos e indicadores)* | Equipe | ✅ Pronto |
-| **Apresentação aos Stakeholders** *(consolidação executiva dos resultados)* | Equipe | ⏳ Em aberto *(próxima Sprint)* |
+### 🔹 Dia 1
+* **O que foi realizado:** *(ex.: configuração inicial do repositório, divisão das frentes e inspeção inicial das bases)*
+* **O que será feito a seguir:** *(ex.: início da limpeza de dados e verificação de acessos ao quadro Kanban)*
+* **Bloqueios / Desafios:** Visibilidade do quadro Kanban restrita apenas ao criador do repositório.
 
-> **Nota sobre o acompanhamento:** O uso do quadro Scrum/Kanban (colunas *Pendente*, *Em Andamento* e *Pronto*) garantiu clareza sobre quem estava atuando em cada etapa, evitando duplicidade de esforço e facilitando as checagens rápidas (*Daily Scrums*) ao final de cada "dia" simulado.
+### 🔹 Dia 2
+* **O que foi realizado:** *(ex.: ajuste de permissões/colaboradores e início do tratamento de valores nulos e padronização)*
+* **O que será feito a seguir:** *(ex.: cruzamento entre as planilhas/bases e validação de consistência)*
+* **Bloqueios / Desafios:** Inconsistência de dados entre as diferentes bases utilizadas.
+
+### 🔹 Dia 3
+* **O que foi realizado:** *(ex.: resolução das inconsistências entre bases e conclusão da limpeza de dados)*
+* **O que será feito a seguir:** *(ex.: início da análise exploratória em Python/Google Colab)*
+* **Bloqueios / Desafios:** *(nenhum / inserir observação da equipe)*
+
+### 🔹 Dia 4
+* **O que foi realizado:** *(ex.: execução da análise exploratória e levantamento dos principais padrões e métricas)*
+* **O que será feito a seguir:** *(ex.: geração dos gráficos e visualizações finais)*
+* **Bloqueios / Desafios:** *(nenhum / inserir observação da equipe)*
+
+### 🔹 Dia 5
+* **O que foi realizado:** *(ex.: finalização das visualizações de dados e commits finais no GitHub)*
+* **O que será feito a seguir:** *(ex.: estruturação da apresentação aos stakeholders na próxima Sprint)*
+* **Bloqueios / Desafios:** Tempo curto da Sprint para concluir a etapa de apresentação executiva.
 
 ---
 
