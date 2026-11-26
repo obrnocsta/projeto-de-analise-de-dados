@@ -43,12 +43,12 @@ Cada dia simulado teve duração de **4 minutos**, seguido por uma **Reunião Di
 ### 🔹 Dia 1
 * **O que foi realizado:** *Raisa realizou a limpeza inicial dos dados, tarefa impeditiva para a progressão das restantes do time*
 * **O que será feito a seguir:** *Análise exploratória*
-* **Bloqueios / Desafios:** Raisa enquanto estagiária teve algumas dúvida e por isso alocou algum tempo com os analistas plenas tirando dúvidas.
+* **Bloqueios / Desafios:** Raisa enquanto estagiária teve algumas dúvida e por isso alocou algum tempo com os analistas plenos tirando dúvidas.
 
 ### 🔹 Dia 2
-* **O que foi realizado:** *(ex.: ajuste de permissões/colaboradores e início do tratamento de valores nulos e padronização)*
-* **O que será feito a seguir:** *(ex.: cruzamento entre as planilhas/bases e validação de consistência)*
-* **Bloqueios / Desafios:** Inconsistência de dados entre as diferentes bases utilizadas.
+* **O que foi realizado:** *Modelagem do modelo probabilístico a ser utilizado*
+* **O que será feito a seguir:** *Re-análise por conta do impedimento abaixo*
+* **Bloqueios / Desafios:** Após a conclusão da modelagem, Alexandre notou que o modelo probabilístico escolhido não se adequou às variáveis e por isso, terá que re-analisá-las.
 
 ### 🔹 Dia 3
 * **O que foi realizado:** *(ex.: resolução das inconsistências entre bases e conclusão da limpeza de dados)*
